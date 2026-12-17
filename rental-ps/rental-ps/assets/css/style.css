@@ -1,0 +1,15 @@
+.app-sidebar { background: linear-gradient(180deg, #0f1021, #1b1b3a) !important; }
+.btn-ps { background: linear-gradient(90deg, #0d6efd, #6f42c1); color: #fff; border: 0; }
+.btn-ps:hover { color: #fff; opacity: .9; }
+.stat-card { border: 0; color: #fff; border-radius: 14px; }
+.stat-card i { font-size: 2.6rem; opacity: .5; }
+.g1 { background: linear-gradient(135deg, #0d6efd, #3b82f6); }
+.g2 { background: linear-gradient(135deg, #198754, #20c997); }
+.g3 { background: linear-gradient(135deg, #dc3545, #fd7e14); }
+.g4 { background: linear-gradient(135deg, #6f42c1, #a56bff); }
+.g5 { background: linear-gradient(135deg, #0f1021, #3b3b6d); }
+.g6 { background: linear-gradient(135deg, #6610f2, #0d6efd); }
+.unit-img { width: 64px; height: 48px; object-fit: cover; border-radius: 6px; }
+.login-bg { min-height: 100vh; display: flex; align-items: center; justify-content: center;
+            background: linear-gradient(135deg, #0f1021, #3b1c78, #0d6efd); }
+.login-card { width: 100%; max-width: 380px; border-radius: 16px; }
